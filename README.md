@@ -1,11 +1,11 @@
-# AB-620 Rewritten Share Pack
+# AB-620 Share Pack
 
-This repository pack contains **originally rewritten study notes** for AB-620 based on public source material, plus a catalog of the same video assets referenced in the LinkedIn posts.
+This repository pack containsfor AB-620 based on public source material, plus a catalog of the same video assets referenced in the LinkedIn posts.
 
 ## What is included
 
-- `notes/day-1-rewritten.md` — Day 1 rewritten notes (agent foundations, harnesses, workflows, ALM).
-- `notes/day-2-rewritten.md` — Day 2 rewritten notes (integration patterns, tools, MCP, connected agents).
+- `notes/day-1.md` — Day 1 notes (agent foundations, harnesses, workflows, ALM).
+- `notes/day-2.md` — Day 2  notes (integration patterns, tools, MCP, connected agents).
 - `videos/video-catalog.md` — same video sources used in the original posts, organized by lab sequence.
 
 ## Source references
