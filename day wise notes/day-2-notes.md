@@ -22,6 +22,14 @@
 
 Day 2 shifts from foundations to integration depth: workflows with approvals, enterprise grounding, connector/tool strategy, MCP onboarding, Dataverse operations, and multi-agent routing design.
 
+```mermaid
+flowchart LR
+    A[Complete Lab 2 workflows] --> B[Add approvals + monitor runs]
+    B --> C[Lab 3: Dataverse + Tools + MCP]
+    C --> D[Connected agent patterns]
+    D --> E[Ready for Day 3 evaluation/publish]
+```
+
 [⬆ Back to top](#ab-620-study-notes--day-2)
 
 ## 2) Memory and personalization
@@ -45,6 +53,18 @@ Typical AB-620 pattern for return/refund scenarios:
 5. return reference/status to the rep.
 
 Key exam point: **no update tool/workflow step = no update**, even if instructions ask for it.
+
+```mermaid
+flowchart TD
+    A[Return request received] --> B[Lookup order data]
+    B --> C{Eligible?}
+    C -- No --> D[Respond with policy outcome]
+    C -- Yes --> E[Request approval]
+    E --> F{Approved?}
+    F -- No --> G[Notify rejection]
+    F -- Yes --> H[Write Dataverse authorization]
+    H --> I[Return status + reference]
+```
 
 [⬆ Back to top](#ab-620-study-notes--day-2)
 
@@ -93,6 +113,14 @@ Approval placement rule: approvals must occur **before** irreversible writes.
   - many internal services are already exposed through an MCP layer,
   - a unified integration entry point is preferred over many separate connectors.
 - Secure and scope access carefully; allow only necessary tools.
+
+```mermaid
+flowchart LR
+    Agent[Copilot Studio Agent] --> MCP[MCP Server]
+    MCP --> T1[Inventory tool]
+    MCP --> T2[Ticketing tool]
+    MCP --> T3[Knowledge lookup tool]
+```
 
 [⬆ Back to top](#ab-620-study-notes--day-2)
 

@@ -22,6 +22,14 @@
 
 Day 1 is about building a strong base in Copilot Studio: selecting the right harness, writing robust instructions, structuring components correctly, and setting up environments and solutions so the agent can evolve safely.
 
+```mermaid
+flowchart LR
+    A[LP1: Design and configure agents] --> B[Lab 1: Environment + Solution + Agent]
+    B --> C[Instructions + Skills + Knowledge]
+    C --> D[LP2: Automate with workflows]
+    D --> E[Lab 2: Data setup + workflow foundation]
+```
+
 [⬆ Back to top](#ab-620-study-notes--day-1)
 
 ## 2) Core exam mindset
@@ -59,6 +67,17 @@ Quick exam clue: if the requirement says "decide, adapt, route, recover," priori
 | Skills | Reusable on-demand procedures | Using skills for universal behavior rules |
 | Workflows | Deterministic, auditable execution | Using workflows for open-ended reasoning |
 | Memory | Context continuity and personalization | Storing secrets/PII |
+
+```mermaid
+flowchart TB
+    U[User request] --> O((Orchestrator))
+    O --> I[Instructions]
+    O --> K[Knowledge]
+    O --> T[Tools]
+    O --> S[Skills]
+    O --> W[Workflows]
+    O --> M[Memory]
+```
 
 [⬆ Back to top](#ab-620-study-notes--day-1)
 
@@ -102,6 +121,22 @@ Use workflows when outcomes must be repeatable and auditable:
 - explicit output payload,
 - optional confirmation before high-impact actions,
 - run-history monitoring for failures/waits.
+
+```mermaid
+sequenceDiagram
+    participant Rep as Support Rep
+    participant Agent as Copilot Agent
+    participant Flow as Workflow
+    participant DV as Dataverse
+    Rep->>Agent: Process return for order
+    Agent->>Rep: Confirm details
+    Rep->>Agent: Confirmed
+    Agent->>Flow: Start workflow
+    Flow->>DV: Validate + write record
+    DV-->>Flow: Status + reference
+    Flow-->>Agent: Output payload
+    Agent-->>Rep: Return authorization summary
+```
 
 [⬆ Back to top](#ab-620-study-notes--day-1)
 
