@@ -1,4 +1,4 @@
-# AB-620 Video Catalog (Same Source Videos)
+# AB-620 Video Catalog 
 
 These are direct video source URLs extracted from the two LinkedIn posts you shared.
 
