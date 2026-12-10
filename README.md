@@ -8,6 +8,17 @@ This repository pack containsfor AB-620 based on public source material, plus a 
 - `notes/day-2.md` — Day 2  notes (integration patterns, tools, MCP, connected agents).
 - `videos/video-catalog.md` — same video sources used in the original posts, organized by lab sequence.
 
+## Watch videos
+
+For reliable playback, watch from the original LinkedIn posts:
+
+1. Part 1 (Labs 1 and 2):  
+   https://www.linkedin.com/pulse/ab-620-ai-agent-builder-associate-part-1-neeraj-kumar-ykorc/
+2. Part 2 (Labs 3, 4 and 5):  
+   https://www.linkedin.com/pulse/copy-ab-620-ai-agent-builder-associate-part-2-neeraj-kumar-gjihc/
+
+If you want per-lab direct links, see `videos/video-catalog.md`.
+
 ## Source references
 
 - LinkedIn Part 1:  
