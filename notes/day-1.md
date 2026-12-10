@@ -1,4 +1,4 @@
-# AB-620 Study Notes (Rewritten) — Day 1
+# AB-620 Study Notes — Day 1
 
 ## 1) Day 1 focus
 
