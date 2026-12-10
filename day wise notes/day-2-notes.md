@@ -1,22 +1,28 @@
 # AB-620 Study Notes — Day 2
 
+![Exam](https://img.shields.io/badge/Exam-AB--620-0078D4?style=flat-square&logo=microsoft&logoColor=white)
+![Day](https://img.shields.io/badge/Day-2%20of%203-107C10?style=flat-square)
+![Focus](https://img.shields.io/badge/Focus-Integrations%20%26%20Tools-5C2D91?style=flat-square)
+
 ## Table of contents
 
-1. Day 2 focus
-2. Memory and personalization
-3. Workflow execution for business actions
-4. Approval models to know
-5. Integration decision framework
-6. Tooling strategy and selection behavior
-7. MCP essentials
-8. Dataverse operational basics
-9. Connected agent architecture
-10. Day 2 lab takeaway summary
-11. High-value Day 2 revision list
+- [1) Day 2 focus](#1-day-2-focus)
+- [2) Memory and personalization](#2-memory-and-personalization)
+- [3) Workflow execution for business actions](#3-workflow-execution-for-business-actions)
+- [4) Approval models to know](#4-approval-models-to-know)
+- [5) Integration decision framework](#5-integration-decision-framework)
+- [6) Tooling strategy and selection behavior](#6-tooling-strategy-and-selection-behavior)
+- [7) MCP essentials](#7-mcp-essentials)
+- [8) Dataverse operational basics](#8-dataverse-operational-basics)
+- [9) Connected agent architecture](#9-connected-agent-architecture)
+- [10) Day 2 lab takeaway summary](#10-day-2-lab-takeaway-summary)
+- [11) High-value Day 2 revision list](#11-high-value-day-2-revision-list)
 
 ## 1) Day 2 focus
 
 Day 2 shifts from foundations to integration depth: workflows with approvals, enterprise grounding, connector/tool strategy, MCP onboarding, Dataverse operations, and multi-agent routing design.
+
+[⬆ Back to top](#ab-620-study-notes--day-2)
 
 ## 2) Memory and personalization
 
@@ -25,6 +31,8 @@ Day 2 shifts from foundations to integration depth: workflows with approvals, en
   - short-term conversational continuity,
   - cross-session remembered preferences (if enabled by design).
 - Never use memory for credentials or sensitive personal data.
+
+[⬆ Back to top](#ab-620-study-notes--day-2)
 
 ## 3) Workflow execution for business actions
 
@@ -38,6 +46,8 @@ Typical AB-620 pattern for return/refund scenarios:
 
 Key exam point: **no update tool/workflow step = no update**, even if instructions ask for it.
 
+[⬆ Back to top](#ab-620-study-notes--day-2)
+
 ## 4) Approval models to know
 
 | Model | Best use case |
@@ -48,6 +58,8 @@ Key exam point: **no update tool/workflow step = no update**, even if instructio
 | Request for information | Required data missing before continuation |
 
 Approval placement rule: approvals must occur **before** irreversible writes.
+
+[⬆ Back to top](#ab-620-study-notes--day-2)
 
 ## 5) Integration decision framework
 
@@ -60,6 +72,8 @@ Approval placement rule: approvals must occur **before** irreversible writes.
 | Delegation to domain specialist | Connected agent |
 | M365 personal work context grounding | Work IQ |
 
+[⬆ Back to top](#ab-620-study-notes--day-2)
+
 ## 6) Tooling strategy and selection behavior
 
 - Tool descriptions control orchestration quality.
@@ -70,6 +84,8 @@ Approval placement rule: approvals must occur **before** irreversible writes.
   - required inputs,
   - expected output.
 
+[⬆ Back to top](#ab-620-study-notes--day-2)
+
 ## 7) MCP essentials
 
 - MCP is a standard way to expose tool capabilities to model-driven agents.
@@ -78,11 +94,15 @@ Approval placement rule: approvals must occur **before** irreversible writes.
   - a unified integration entry point is preferred over many separate connectors.
 - Secure and scope access carefully; allow only necessary tools.
 
+[⬆ Back to top](#ab-620-study-notes--day-2)
+
 ## 8) Dataverse operational basics
 
 - Dataverse acts as structured system of record for many lab tasks.
 - Read and write are separate capabilities.
 - Frequent troubleshooting cause: table exists but sample rows were never imported.
+
+[⬆ Back to top](#ab-620-study-notes--day-2)
 
 ## 9) Connected agent architecture
 
@@ -94,12 +114,16 @@ Routing quality depends on:
 2. non-overlapping orchestration guidance in parent instructions,
 3. scenario-based testing in Preview/trace views.
 
+[⬆ Back to top](#ab-620-study-notes--day-2)
+
 ## 10) Day 2 lab takeaway summary
 
 - Lab 2 completion emphasizes deterministic automation with approvals and monitoring.
 - Lab 3 emphasizes grounding and action surfaces: Dataverse tools, connector actions, MCP tools, workflow tools, and routing clarity.
 
-## 11) High-value AB-620 Day 2 revision list
+[⬆ Back to top](#ab-620-study-notes--day-2)
+
+## 11) High-value Day 2 revision list
 
 1. Integration pattern selection by business intent.
 2. Tool description design for reliable orchestration.
@@ -107,3 +131,12 @@ Routing quality depends on:
 4. MCP vs connector vs API-tool choice.
 5. User auth vs maker auth implications.
 6. Connected-agent routing design and testing.
+
+<details>
+<summary><strong>Rapid revision drill (Day 2)</strong></summary>
+
+- Live data lookups and actions should be handled by **tools**.
+- Policy-bound repeatable tasks should be handled by **workflows**.
+- High-impact updates should include **approval before write**.
+- Multi-domain complexity should be handled with **connected agents**.
+</details>
