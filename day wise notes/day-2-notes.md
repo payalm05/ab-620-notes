@@ -1,4 +1,18 @@
-# AB-620 Study Notes— Day 2
+# AB-620 Study Notes — Day 2
+
+## Table of contents
+
+1. Day 2 focus
+2. Memory and personalization
+3. Workflow execution for business actions
+4. Approval models to know
+5. Integration decision framework
+6. Tooling strategy and selection behavior
+7. MCP essentials
+8. Dataverse operational basics
+9. Connected agent architecture
+10. Day 2 lab takeaway summary
+11. High-value Day 2 revision list
 
 ## 1) Day 2 focus
 

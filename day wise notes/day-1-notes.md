@@ -1,5 +1,19 @@
 # AB-620 Study Notes — Day 1
 
+## Table of contents
+
+1. Day 1 focus
+2. Core exam mindset
+3. Harness selection logic
+4. Agent design components
+5. Cost and credits essentials
+6. Instruction quality checklist
+7. Environments, solutions, and ALM
+8. Workflow fundamentals
+9. Human-in-the-loop baseline pattern
+10. Day 1 lab takeaway summary
+11. High-value Day 1 revision list
+
 ## 1) Day 1 focus
 
 Day 1 is about building a strong base in Copilot Studio: selecting the right harness, writing robust instructions, structuring components correctly, and setting up environments and solutions so the agent can evolve safely.

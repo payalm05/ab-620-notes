@@ -1,11 +1,11 @@
 # AB-620 Share Pack
 
-This repository pack containsfor AB-620 based on public source material, plus a catalog of the same video assets referenced in the LinkedIn posts.
+This repository contains AB-620 day-wise notes based on public source material, plus a catalog of the same video assets referenced in the LinkedIn posts.
 
 ## What is included
 
-- `notes/day-1.md` — Day 1 notes (agent foundations, harnesses, workflows, ALM).
-- `notes/day-2.md` — Day 2  notes (integration patterns, tools, MCP, connected agents).
+- `day wise notes/day-1-notes.md` — Day 1 notes (agent foundations, harnesses, workflows, ALM).
+- `day wise notes/day-2-notes.md` — Day 2 notes (integration patterns, tools, MCP, connected agents).
 - `videos/video-catalog.md` — same video sources used in the original posts, organized by lab sequence.
 
 ## Watch videos
@@ -32,4 +32,4 @@ If you want per-lab direct links, see `videos/video-catalog.md`.
 
 ## Sharing note
 
-The notes in this pack are rewritten in fresh wording and structure for personal sharing and learning support. Keep the source links above when reposting.
+The notes in this pack are original study notes prepared for personal sharing and learning support. Keep the source links above when reposting.
