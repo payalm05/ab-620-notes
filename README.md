@@ -17,6 +17,12 @@ For reliable playback, watch from the original LinkedIn posts:
 2. Part 2 (Labs 3, 4 and 5):  
    https://www.linkedin.com/pulse/copy-ab-620-ai-agent-builder-associate-part-2-neeraj-kumar-gjihc/
 
+### Click preview images
+
+[![AB-620 Part 1 video preview](https://media.licdn.com/dms/image/v2/D5612AQE4DkAXndA4MQ/article-cover_image-shrink_720_1280/B56aI4Whp1GgAQ-/0/1796241759852?e=2147483647&v=beta&t=S8hCBVYA-N32XxSuSf9Ww6MsSPQ6EPu-2yuk9r0rk4Q)](https://www.linkedin.com/pulse/ab-620-ai-agent-builder-associate-part-1-neeraj-kumar-ykorc/)
+
+[![AB-620 Part 2 video preview](https://media.licdn.com/dms/image/v2/D5612AQHTo4X2c1P87A/article-cover_image-shrink_720_1280/B56aI4ez_aH0AU-/0/1796243932338?e=2147483647&v=beta&t=ifc0mSngRQjO7QoOt0kznUTQUXSdfT721WWRB2APjFM)](https://www.linkedin.com/pulse/copy-ab-620-ai-agent-builder-associate-part-2-neeraj-kumar-gjihc/)
+
 If you want per-lab direct links, see `videos/video-catalog.md`.
 
 ## Source references
