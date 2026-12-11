@@ -221,3 +221,49 @@ Related recommendation mentioned: **AI-102/AI-103 style deeper development track
 - Keep operational state in system-of-record data stores, not memory-only context.
 - Use MCP when standardizing multi-tool external integrations.
 </details>
+
+[⬆ Back to top](#ab-620-study-notes--day-3)
+
+## AB-620 | Learning resources and useful links
+
+### Course and hands-on learning
+
+- https://learn.microsoft.com/en-us/training/courses/ab-620t00  
+  Official course page covering the learning objectives and skills explored during the training.
+
+- https://learn.microsoft.com/en-us/training/paths/create-extend-custom-copilots-microsoft-copilot-studio/  
+  Self-paced learning to practice building agents, working with topics, entities, variables, and extending agent capabilities.
+
+- https://aka.ms/esilabs  
+  Access the lab environment to complete the practical exercises using the lab credentials and key provided during training.
+
+- https://github.com/payalm05/ab-620-notes  
+  Shared GitHub repository for revisiting course notes and supporting materials.
+
+### Technical documentation
+
+- https://learn.microsoft.com/en-us/microsoft-copilot-studio/advanced-connectors  
+  Learn how to connect agents to Microsoft and external services using prebuilt and custom connectors.
+
+- https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/  
+  Best practices for designing, implementing, securing, and managing agent solutions, including workflows, skills, and MCP.
+
+- https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/add-custom-copilot  
+  Reference for integrating Copilot Studio agents with Power Apps. Note that this is a preview-era feature being discontinued for new canvas apps.
+
+### Additional learning and career resources
+
+- https://partner.microsoft.com/en-us/training  
+  Partner-focused training, skilling, and certification resources.
+
+- https://learn.microsoft.com/en-us/credentials/  
+  Explore Microsoft certifications and credentials to validate your technical knowledge.
+
+- https://learn.microsoft.com/en-us/credentials/applied-skills/  
+  Scenario-based credentials that validate practical skills through assessments.
+
+- https://aiskillsnavigator.microsoft.com/  
+  Discover AI learning resources and pathways to continue building your skills.
+
+- https://customers.microsoft.com/  
+  Explore real-world examples of how organizations use Microsoft solutions to address business challenges.
