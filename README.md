@@ -6,6 +6,7 @@ This repository contains AB-620 day-wise notes based on public source material, 
 
 - `day wise notes/day-1-notes.md` — Day 1 notes (agent foundations, harnesses, workflows, ALM).
 - `day wise notes/day-2-notes.md` — Day 2 notes (integration patterns, tools, MCP, connected agents).
+- `day wise notes/day-3-notes.md` — Day 3 notes (evaluation, publishing, governance, certification roadmap).
 - `videos/video-catalog.md` — same video sources used in the original posts, organized by lab sequence.
 
 ## Watch videos
