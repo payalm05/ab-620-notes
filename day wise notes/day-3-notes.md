@@ -267,3 +267,42 @@ Related recommendation mentioned: **AI-102/AI-103 style deeper development track
 
 - https://customers.microsoft.com/  
   Explore real-world examples of how organizations use Microsoft solutions to address business challenges.
+
+[⬆ Back to top](#ab-620-study-notes--day-3)
+
+## AB-620 course spotlight and module extracts
+
+### AB-620T00 course snapshot
+
+Source: https://learn.microsoft.com/en-us/training/courses/ab-620t00
+
+- **Course:** Design and build integrated AI agent solutions in Copilot Studio (AB-620T00-A)
+- **Level:** Intermediate
+- **Duration:** 3 days
+- **Primary roles:** Developer, App Maker
+- **Focus areas:** production-ready agents, multi-agent solution design, workflow automation, enterprise integration, testing/deployment/monitoring, and ALM
+- **Related certification:** Microsoft Certified: AI Agent Builder Associate
+
+### Module extract: Implement ALM for agents in Power Platform
+
+Source: https://learn.microsoft.com/en-us/training/modules/implement-alm-agents-power-platform/
+
+Key points extracted:
+
+1. Move agents from development to production through a **repeatable, governed ALM path**.
+2. Plan and separate **dev/test/prod environments** for controlled lifecycle management.
+3. Package agents and dependencies in **custom solutions**.
+4. Externalize environment-specific settings with **environment variables** and **connection references**.
+5. Use **Power Platform pipelines** and **service principals** for reliable deployment automation.
+
+### Module extract (800 XP): Design a responsible AI strategy for agents in Copilot Studio
+
+Source: https://learn.microsoft.com/en-us/training/modules/design-responsible-ai-strategy-copilot-studio/
+
+Key points extracted:
+
+1. Apply Microsoft responsible AI principles to concrete agent design decisions.
+2. Configure **content moderation** for both standard and Microsoft Copilot harnesses.
+3. Evaluate model choices for **safety and production readiness** before broad rollout.
+4. Design and enforce **guardrails** that keep the agent inside intended scope.
+5. Build **transparency practices** so users understand the agent’s behavior and limits.
